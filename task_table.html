@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        table { font-family: sans-serif; border-collapse: collapse; width: 100%; }
+        td, th { border: 1px solid #dddddd; text-align: left; padding: 8px; }
+        tr:nth-child(even) { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <h2>İşçi Siyahısı</h2>
+    <table id="employee-table">
+      <tr>
+        <th>Ad</th>
+        <th>Vəzifə</th>
+        <th>Status</th>
+      </tr>
+      <tr>
+        <td>Elçin</td>
+        <td>Tester</td>
+        <td><button onclick="this.innerText='Aktiv'">Yoxla</button></td>
+      </tr>
+      <tr>
+        <td>Leyla</td>
+        <td>Developer</td>
+        <td><button onclick="this.innerText='Aktiv'">Yoxla</button></td>
+      </tr>
+      <tr>
+        <td>Anar</td>
+        <td>Manager</td>
+        <td><button onclick="this.innerText='Aktiv'">Yoxla</button></td>
+      </tr>
+    </table>
+</body>
+</html>

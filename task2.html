@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>iFrame Tapşırıq 2</title>
+    <style>
+        body { font-family: sans-serif; padding: 30px; background-color: #f0f2f5; }
+        .box { border: 2px solid #2ecc71; padding: 20px; background: white; border-radius: 10px; }
+        iframe { width: 100%; height: 350px; border: 1px dashed #7f8c8d; margin-top: 15px; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>Əsas Səhifə (Panel)</h1>
+        <p>Aşağıdakı qeydiyyat forması başqa bir frame-dədir:</p>
+
+        <iframe id="registration-frame" srcdoc="
+            <html>
+                <body style='font-family: sans-serif; padding: 20px;'>
+                    <h3>İstifadəçi Qeydiyyatı</h3>
+                    <label>Adınız:</label><br>
+                    <input type='text' id='user-name' placeholder='Adınızı yazın...'><br><br>
+
+                    <label>Kursu seçin:</label><br>
+                    <select id='course-select'>
+                        <option value='none'>Seçin...</option>
+                        <option value='playwright'>Playwright</option>
+                        <option value='python'>Python</option>
+                        <option value='selenium'>Selenium</option>
+                    </select><br><br>
+
+                    <button id='submit-btn' onclick='document.getElementById(&quot;res&quot;).innerText=&quot;Tamamlandı!&quot;'>Göndər</button>
+                    <p id='res' style='color: blue; font-weight: bold; height: 20px;'></p>
+                </body>
+            </html>
+        "></iframe>
+    </div>
+</body>
+</html>
